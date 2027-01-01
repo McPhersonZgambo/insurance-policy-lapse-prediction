@@ -58,7 +58,7 @@ These metrics allow comparison between standalone actuarial models and machine l
 ---
 
 ## Dataset
-The empirical analysis uses **secondary life insurance policy data** obtained from publicly available source (Kaggle).
+The empirical analysis uses **secondary life insurance policy data**
 
 While the dataset is not Malawi-specific, the modeling framework is **directly applicable to life insurance portfolios in Malawi and other emerging markets**, where policy lapse poses significant operational and financial challenges.
 
